@@ -220,6 +220,7 @@ function initMotion() {
     .from('.hero-fade', { y: 24, opacity: 0, duration: 1, stagger: .08 }, '-=1')
     .from('.hero-card', { clipPath: 'inset(100% 0 0 0 round 200px 200px 28px 28px)', duration: 1.4 }, '-=1.3')
     .to('.hero-card .draw', { strokeDashoffset: 0, duration: 2.2, stagger: .06, ease: 'power2.inOut' }, '-=1')
+    .from('.hero-photo', { scale: 1.15, duration: 2.2, ease: 'expo.out' }, '-=1.6')
     .from('.hero-card .joint', { scale: 0, transformOrigin: 'center', duration: .6, stagger: .06, ease: 'back.out(3)' }, '-=1.2')
     .from('.float-chip', { y: 30, opacity: 0, duration: 1, stagger: .15 }, '-=1');
 
