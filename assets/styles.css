@@ -413,3 +413,13 @@ section{scroll-margin-top:70px}
 .home-visual .illus-note{color:#fff;background:rgba(16,61,50,.5);padding:4px 10px;border-radius:999px;z-index:1}
 @media (max-width:640px){.c1 .card-media{height:200px}}
 @media (max-width:1000px){.c1 .card-media,.c5 .card-media{height:260px}}
+/* image framing fix: frames follow each photo's natural shape */
+.card-media,.c1 .card-media,.c5 .card-media{height:auto!important;aspect-ratio:5/4}
+.c1 .card-media{aspect-ratio:16/10}
+.c5 .card-media,.c7 .card-media{aspect-ratio:4/5}
+.card-media img{object-position:50% 30%}
+.hero-visual{aspect-ratio:4/5}
+.home-split{align-items:stretch}
+@media (max-width:1000px){.c5 .card-media{aspect-ratio:4/3}}
+@media (max-width:900px){.home-visual{min-height:0;aspect-ratio:1/1}.hero-visual{aspect-ratio:4/5}}
+@media (max-width:640px){.c5 .card-media,.c7 .card-media{aspect-ratio:4/5}}
