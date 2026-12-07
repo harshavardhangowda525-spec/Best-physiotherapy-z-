@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://harshavardhangowda525-spec.github.io/Best-physiotherapy-z-/sitemap.xml
